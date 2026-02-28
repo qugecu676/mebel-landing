@@ -1,0 +1,122 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Мебель под заказ | Кухни, шкафы, гардеробные</title>
+  <meta name="description" content="Производство мебели под заказ: кухни, шкафы и гардеробные. Ответьте на 4 вопроса и получите расчет стоимости с подбором материалов.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Oranienbaum&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg-blur bg-blur-1" aria-hidden="true"></div>
+  <div class="bg-blur bg-blur-2" aria-hidden="true"></div>
+
+  <header class="hero" id="top">
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow">Мебель под ваш проект без переплат</p>
+        <h1>Кухни, шкафы и гардеробные на заказ за 14-21 день</h1>
+        <p class="lead">Собственное производство, договор и фиксированная смета. Пройдите короткий квиз и получите ориентировочную стоимость уже сегодня.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#quiz">Рассчитать стоимость</a>
+          <a class="btn btn-ghost" href="#cases">Смотреть примеры</a>
+        </div>
+        <ul class="hero-badges">
+          <li>Гарантия 3 года</li>
+          <li>Бесплатный замер</li>
+          <li>Материалы под ваш бюджет</li>
+        </ul>
+      </div>
+      <aside class="hero-card">
+        <p class="hero-card-label">Быстрый старт</p>
+        <h2>Бонус за заявку</h2>
+        <p>Оставьте контакты после квиза и получите 3 варианта комплектации с разницей по цене.</p>
+        <a class="btn btn-primary btn-full" href="#quiz">Получить расчет</a>
+      </aside>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" id="why-us">
+      <div class="container">
+        <h2>Почему выбирают нас</h2>
+        <div class="features-grid">
+          <article class="feature">
+            <h3>Собственное производство</h3>
+            <p>Контролируем качество на каждом этапе и не платим посредникам.</p>
+          </article>
+          <article class="feature">
+            <h3>Прозрачная смета</h3>
+            <p>Вы заранее видите стоимость материалов, фурнитуры и работ.</p>
+          </article>
+          <article class="feature">
+            <h3>Сроки в договоре</h3>
+            <p>Фиксируем даты изготовления и монтажа официально.</p>
+          </article>
+          <article class="feature">
+            <h3>Проект под вас</h3>
+            <p>Подберем стиль, цвет и конфигурацию под размеры вашего помещения.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="cases">
+      <div class="container">
+        <h2>Что мы делаем</h2>
+        <div class="cases-grid">
+          <article class="case-card">
+            <span>Кухни</span>
+            <p>От компактных до полноформатных с островом и встроенной техникой.</p>
+          </article>
+          <article class="case-card">
+            <span>Шкафы-купе</span>
+            <p>Системы хранения от пола до потолка с учетом каждой ниши.</p>
+          </article>
+          <article class="case-card">
+            <span>Гардеробные</span>
+            <p>Продуманная эргономика, подсветка и зонирование для всей семьи.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="quiz">
+      <div class="container">
+        <div class="quiz-wrap">
+          <div class="quiz-head">
+            <p class="eyebrow">Квиз-заявка</p>
+            <h2>Ответьте на 4 вопроса и получите расчет</h2>
+            <p>Это займет около 1 минуты. После квиза оставьте контакт, и мы отправим расчет в удобный мессенджер.</p>
+          </div>
+          <div class="quiz-progress" aria-hidden="true">
+            <div class="quiz-progress-bar" id="quizProgressBar"></div>
+          </div>
+          <div id="quizContainer" class="quiz-card"></div>
+          <p id="quizStatus" class="quiz-status" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="cta">
+      <div class="container cta">
+        <h2>Нужна консультация до квиза?</h2>
+        <p>Позвоните нам или напишите в WhatsApp, подскажем по срокам и материалам.</p>
+        <a class="btn btn-primary" href="tel:+79990000000">+7 (999) 000-00-00</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© 2026 Мебель под заказ</p>
+      <a href="#top">Наверх</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
